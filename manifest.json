@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "PrzylesieGo! Ustawki rowerowe",
+  "short_name": "PrzylesieGo!",
+  "description": "Umawiaj się ze znajomymi na wspólną jazdę rowerem: kto jedzie, trasa, wiatr, zapisy.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8e9ed",
+  "theme_color": "#e8e9ed",
+  "lang": "pl",
+  "icons": [
+    {
+      "src": "icon-b-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-b-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-b-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
